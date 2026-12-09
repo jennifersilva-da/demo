@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Agenda Cheia · pacotes para salões · Jennifer Silva</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F1EB;--ink:#3B2F2B;--tc:#B9806A;--soft:#EFE4DA;--q:#6f645d}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-weight:300;line-height:1.6;font-size:16px}
+.w{max-width:1040px;margin:0 auto;padding:36px 20px 60px}
+.eb{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--tc);font-weight:500}
+h1{font-family:Lora,serif;font-weight:400;font-size:clamp(32px,6vw,48px);line-height:1.12;margin:10px 0 10px}
+h1 em{color:var(--tc)}
+h2{font-family:Lora,serif;font-weight:400;font-size:28px;margin:0 0 14px}
+.lead{max-width:640px;color:#5a4d46;font-size:17px}
+.for{display:none;margin-top:16px;background:#fff;border-radius:16px;padding:12px 16px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px;margin-top:30px;align-items:start}
+.p{background:#fff;border-radius:24px;padding:26px 22px;box-shadow:0 12px 34px -24px rgba(59,47,43,.45);position:relative}
+.p.top{outline:2px solid var(--tc)}
+.tag{position:absolute;top:-12px;left:22px;background:var(--tc);color:#fff;font-size:12px;font-weight:500;letter-spacing:.08em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.p h3{font-family:Lora,serif;font-weight:500;font-size:24px}
+.p .for-w{color:var(--q);font-size:14px;min-height:44px}
+.price{font-family:Lora,serif;font-size:44px;margin:10px 0 0;line-height:1}
+.price small{font-family:Poppins;font-size:15px;color:var(--q)}
+.setup{font-size:13.5px;color:var(--q);margin:4px 0 16px}
+ul{list-style:none;display:grid;gap:9px;margin:0 0 20px}
+li{padding-left:26px;position:relative;font-size:15px}
+li:before{content:'✓';position:absolute;left:0;top:0;color:var(--tc);font-weight:500}
+li.plus{font-weight:400}
+li.plus:before{content:'+'}
+.btn{display:block;text-align:center;padding:15px;border-radius:999px;background:var(--tc);color:#fff;text-decoration:none;font-weight:500}
+.btn.l{background:none;border:1.5px solid var(--ink);color:var(--ink)}
+.card{background:#fff;border-radius:24px;padding:24px;margin-top:22px}
+.g2{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+.pilot{background:var(--soft);border-radius:24px;padding:24px;margin-top:30px}
+.steps{counter-reset:s;display:grid;gap:12px;margin-top:6px}
+.st{padding-left:44px;position:relative}
+.st:before{counter-increment:s;content:counter(s);position:absolute;left:0;top:0;width:30px;height:30px;border-radius:50%;background:var(--soft);color:var(--tc);font-family:Lora,serif;display:grid;place-items:center}
+.st b{font-weight:500}
+details{border-bottom:1px solid var(--soft);padding:12px 0}
+details:last-child{border:0}
+summary{cursor:pointer;font-weight:400}
+details p{color:#5a4d46;font-size:15px;margin-top:6px}
+.foot{text-align:center;font-size:12.5px;color:var(--q);margin-top:30px}
+.foot a{color:var(--tc)}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="eb">Agenda Cheia · Jennifer Silva</div>
+  <h1>Mais clientes novas,<br><em>menos mensagens a perguntar.</em></h1>
+  <p class="lead">Um pacote mensal para o seu salão ser encontrado no Google, passar confiança e receber marcações sozinho. Eu trato de tudo; da sua parte são 20 minutos para enviar fotos e aprovar.</p>
+  <p class="for" id="for"></p>
+
+  <div class="grid">
+    <div class="p">
+      <h3>Essencial</h3>
+      <p class="for-w">Para quem quer começar com uma montra profissional.</p>
+      <div class="price">49 €<small> /mês</small></div>
+      <p class="setup">+ 149 € de lançamento (pago uma vez)</p>
+      <ul>
+        <li>Site do seu salão (uma página, pensado para telemóvel)</li>
+        <li>Botão de marcação (WhatsApp, Fresha, Booksy ou outro)</li>
+        <li>Domínio próprio e alojamento incluídos</li>
+        <li>Perfil do Google revisto: fotos, horário, serviços</li>
+        <li>Kit de avaliações: cartão com QR para o balcão e mensagem pronta</li>
+        <li>Pequenas alterações ao site sempre que precisar</li>
+      </ul>
+      <a class="btn l" data-plan="essencial" href="#">Quero o Essencial</a>
+    </div>
+
+    <div class="p top">
+      <span class="tag">O mais escolhido</span>
+      <h3>Completo</h3>
+      <p class="for-w">Para crescer no Google mês após mês.</p>
+      <div class="price">79 €<small> /mês</small></div>
+      <p class="setup">+ 149 € de lançamento (pago uma vez)</p>
+      <ul>
+        <li>Tudo o que está no Essencial</li>
+        <li class="plus">Respostas às suas avaliações do Google</li>
+        <li class="plus">4 publicações por mês no seu perfil do Google</li>
+        <li class="plus">Campanha para pedir avaliações às suas clientes</li>
+        <li class="plus">Relatório simples todos os meses: visitas, chamadas, pedidos de direções</li>
+      </ul>
+      <a class="btn" data-plan="completo" href="#">Quero o Completo</a>
+    </div>
+
+    <div class="p">
+      <h3>Premium</h3>
+      <p class="for-w">Para quem quer o marketing todo tratado.</p>
+      <div class="price">149 €<small> /mês</small></div>
+      <p class="setup">+ 149 € de lançamento (pago uma vez)</p>
+      <ul>
+        <li>Tudo o que está no Completo</li>
+        <li class="plus">8 publicações por mês para o Instagram (design e legenda)</li>
+        <li class="plus">Respostas rápidas no WhatsApp Business: preços, horários, localização</li>
+        <li class="plus">Campanha local de anúncios no Instagram e Facebook (o valor dos anúncios é pago à parte, por si)</li>
+        <li class="plus">Videochamada mensal de 30 minutos para ver resultados</li>
+      </ul>
+      <a class="btn l" data-plan="premium" href="#">Quero o Premium</a>
+    </div>
+  </div>
+
+  <div class="pilot">
+    <h2>Salões fundadores: lançamento grátis</h2>
+    <p>Estou a escolher os 3 primeiros salões da Madeira para começarem comigo. Para eles, os 149 € de lançamento ficam grátis. Em troca peço apenas um testemunho sincero ao fim de 2 meses, se ficar satisfeita.</p>
+  </div>
+
+  <div class="card">
+    <h2>Como funciona</h2>
+    <div class="steps">
+      <div class="st"><b>Escolhe o pacote</b> e paga a primeira mensalidade em segurança pelo Stripe.</div>
+      <div class="st"><b>Recebe um formulário curto</b> e envia-me fotos dos trabalhos e do espaço por WhatsApp.</div>
+      <div class="st"><b>Em 7 dias úteis</b> envio-lhe o site para aprovar. Peça as alterações que quiser.</div>
+      <div class="st"><b>Fica online</b> com o seu domínio, e todos os meses trato do resto do pacote.</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <h2>Perguntas frequentes</h2>
+    <details><summary>Há fidelização?</summary><p>Não. Pode cancelar quando quiser, com 30 dias de aviso. O domínio é seu.</p></details>
+    <details><summary>Posso mudar de pacote?</summary><p>Sim, para cima ou para baixo, a partir do mês seguinte.</p></details>
+    <details><summary>E se já tiver um site?</summary><p>Vemos juntas se faz sentido aproveitá-lo ou começar de novo. Na videochamada explico-lhe sem compromisso.</p></details>
+    <details><summary>Preciso de perceber de tecnologia?</summary><p>Não. Eu trato de tudo e explico-lhe em palavras simples. Só precisa de aprovar.</p></details>
+    <details><summary>Os anúncios estão incluídos no Premium?</summary><p>A criação e a gestão da campanha estão incluídas. O valor pago ao Instagram e ao Facebook pelos anúncios é escolhido e pago por si (por exemplo, 3 € por dia).</p></details>
+  </div>
+
+  <div class="card" style="text-align:center">
+    <h2>Tem dúvidas?</h2>
+    <p style="color:#5a4d46">Explico-lhe tudo numa videochamada de 15 minutos, sem compromisso.</p>
+    <div class="g2" style="margin-top:6px">
+      <a class="btn" href="https://cal.com/jennifer-silva/videochamada-gratuita-o-seu-site">Marcar 15 minutos</a>
+      <a class="btn l" href="https://www.instagram.com/jennifer.webdesign/">Falar comigo no Instagram</a>
+    </div>
+  </div>
+
+  <p class="foot">Jennifer Silva · Web design para salões · Funchal, Madeira · <a href="https://www.instagram.com/jennifer.webdesign/">@jennifer.webdesign</a></p>
+</div>
+<script>
+/* Links de pagamento do Stripe: cole aqui quando os criar. Enquanto estiverem vazios, os botões abrem a marcação no Cal.com. */
+var STRIPE = {
+  essencial: '',
+  completo: '',
+  premium: ''
+};
+var CAL = 'https://cal.com/jennifer-silva/videochamada-gratuita-o-seu-site';
+document.querySelectorAll('[data-plan]').forEach(function(a){
+  var u = STRIPE[a.getAttribute('data-plan')];
+  a.href = u || CAL;
+});
+var q = new URLSearchParams(location.search), n = q.get('para');
+if (n) { var f = document.getElementById('for'); f.textContent = 'Proposta preparada para: ' + n.slice(0, 80); f.style.display = 'block'; }
+</script>
+</body>
+</html>
