@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Diagnóstico gratuito · presença online</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,500;1,400&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F1EB;--ink:#3B2F2B;--tc:#B9806A;--soft:#EFE4DA;--ok:#4f7a5a;--at:#c08a2e;--no:#b5543f}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:Poppins,system-ui,sans-serif;font-weight:300;line-height:1.6;font-size:16px}
+.w{max-width:640px;margin:0 auto;padding:28px 20px 60px}
+.eb{font-size:12px;letter-spacing:.2em;text-transform:uppercase;color:var(--tc);font-weight:500}
+h1{font-family:Lora,serif;font-weight:400;font-size:34px;line-height:1.15;margin:10px 0 6px}
+h1 em{color:var(--tc)}
+h2{font-family:Lora,serif;font-weight:400;font-size:26px;margin:0 0 14px}
+.sub{color:#6f645d;font-size:15px}
+.card{background:#fff;border-radius:22px;padding:22px;margin-top:18px;box-shadow:0 10px 30px -22px rgba(59,47,43,.4)}
+.score{display:flex;align-items:center;gap:20px}
+.ring{width:118px;height:118px;flex:none;border-radius:50%;display:grid;place-items:center;background:conic-gradient(var(--tc) calc(var(--p)*1%),var(--soft) 0)}
+.ring div{width:92px;height:92px;border-radius:50%;background:#fff;display:grid;place-items:center;font-family:Lora,serif;font-size:34px}
+.ring small{font-size:13px;color:#8a7f76;font-family:Poppins}
+.crit{display:grid;gap:10px}
+.c{display:grid;grid-template-columns:28px 1fr;gap:10px;padding:12px 0;border-bottom:1px solid var(--soft)}
+.c:last-child{border:0}
+.dot{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:13px;font-weight:500;margin-top:2px}
+.ok{background:var(--ok)}.atencao{background:var(--at)}.falta{background:var(--no)}
+.c b{font-weight:500}
+.c p{font-size:14.5px;color:#5a4d46}
+.prob{counter-reset:p}
+.pr{padding:14px 0 14px 46px;position:relative;border-bottom:1px solid var(--soft)}
+.pr:last-child{border:0}
+.pr:before{counter-increment:p;content:counter(p);position:absolute;left:0;top:14px;width:32px;height:32px;border-radius:50%;background:var(--soft);color:var(--tc);font-family:Lora,serif;font-size:18px;display:grid;place-items:center}
+.pr b{font-family:Lora,serif;font-weight:500;font-size:19px;display:block;margin-bottom:2px}
+.pr p{font-size:15px;color:#5a4d46}
+.tip{background:var(--soft);border-radius:18px;padding:18px;margin-top:18px}
+.tip b{font-weight:500}
+.cta{text-align:center}
+.btn{display:block;margin:12px 0 0;padding:16px;border-radius:999px;background:var(--tc);color:#fff;text-decoration:none;font-weight:500}
+.btn.l{background:none;border:1.5px solid var(--ink);color:var(--ink)}
+.foot{text-align:center;font-size:12.5px;color:#8a7f76;margin-top:28px}
+.foot a{color:var(--tc)}
+</style>
+</head>
+<body>
+<div class="w" id="app"></div>
+<script>
+var D = {"nome":"Beauty Brows Lisboa","cidade":"Lisboa","nota":"4,9","avaliacoes":79,"data":"09/12/2026","criterios":[{"nome":"Perfil Google","estado":"ok","texto":"Tem 75 fotos, horário, telefone e descrição. O link de marcação é o catálogo de WhatsApp."},{"nome":"Avaliações","estado":"ok","texto":"Nota 4,9 com 79 avaliações, a mais recente de há três semanas."},{"nome":"Respostas às avaliações","estado":"atencao","texto":"Nas avaliações recentes que conseguimos ler não há respostas da dona. Não foi possível confirmar as restantes."},{"nome":"Site","estado":"falta","texto":"Não tem website próprio, apenas um catálogo de WhatsApp."},{"nome":"Instagram","estado":"atencao","texto":"Não foi possível confirmar uma conta de Instagram ativa."},{"nome":"Facilidade de marcar","estado":"atencao","texto":"Uma cliente nova precisa de cerca de três passos, começando pelo catálogo de WhatsApp, sem marcação direta online."}],"pontuacao":62,"resumo_titulo":"Avaliações excelentes, presença online ainda curta","resumo":"76 das 79 avaliações têm cinco estrelas e elogiam o trabalho e o atendimento. Falta, porém, um site próprio e uma forma simples de marcar online.","problemas":[{"titulo":"Marcar depende de mensagens","texto":"Quem quer marcar tem de passar pelo WhatsApp. Clientes que preferem reservar sozinhas podem desistir antes de falar com o salão."},{"titulo":"Sem site próprio","texto":"Quem pesquisa o nome só encontra o perfil do Google e o catálogo de WhatsApp. Sem um sítio próprio, o salão parece menos seguro para quem não conhece."},{"titulo":"Avaliações sem resposta visível","texto":"Nas avaliações que conseguimos ler não há respostas da dona, incluindo uma crítica sobre micropigmentação. Quem lê sem ver resposta fica com dúvidas sobre o cuidado com as clientes."}],"dica":"Hoje, responder às três avaliações mais recentes, agradecendo e convidando a voltar, mostra às próximas clientes que a dona acompanha cada opinião."};
+function esc(s){return String(s==null?'':s).replace(/[&<>]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;'}[c]})}
+var ic={ok:'✓',atencao:'!',falta:'✕'};
+var h='';
+h+='<div class="eb">Diagnóstico gratuito · '+esc(D.data||'')+'</div>';
+h+='<h1>'+esc(D.nome)+'<br><em>presença online</em></h1>';
+h+='<p class="sub">'+esc(D.cidade||'')+(D.nota?' · Google '+esc(D.nota)+' ★ ('+esc(D.avaliacoes)+' avaliações)':'')+'</p>';
+h+='<div class="card score"><div class="ring" style="--p:'+(+D.pontuacao||0)+'"><div>'+esc(D.pontuacao)+'<small>/100</small></div></div><div><b style="font-weight:500">'+esc(D.resumo_titulo||'')+'</b><p class="sub" style="margin-top:4px">'+esc(D.resumo||'')+'</p></div></div>';
+h+='<div class="card"><h2>O que analisei</h2><div class="crit">';
+(D.criterios||[]).forEach(function(c){h+='<div class="c"><span class="dot '+esc(c.estado)+'">'+(ic[c.estado]||'•')+'</span><div><b>'+esc(c.nome)+'</b><p>'+esc(c.texto)+'</p></div></div>'});
+h+='</div></div>';
+h+='<div class="card prob"><h2>3 pontos que podem estar a fazer perder marcações</h2>';
+(D.problemas||[]).forEach(function(p){h+='<div class="pr"><b>'+esc(p.titulo)+'</b><p>'+esc(p.texto)+'</p></div>'});
+h+='</div>';
+if(D.dica)h+='<div class="tip"><b>Uma dica para aplicar hoje (grátis):</b><br>'+esc(D.dica)+'</div>';
+h+='<div class="card cta"><h2>Quer ajuda para resolver estes 3 pontos?</h2><p class="sub">Explico-lhe tudo em 15 minutos, sem compromisso.</p>';
+h+='<a class="btn" href="https://cal.com/jennifer-silva/videochamada-gratuita-o-seu-site">Marcar 15 minutos</a>';
+h+='<a class="btn l" href="https://instagram.com/jennifer.webdesign">Falar comigo no Instagram</a></div>';
+h+='<p class="foot">Diagnóstico preparado por Jennifer Silva · <a href="https://instagram.com/jennifer.webdesign">@jennifer.webdesign</a><br>Baseado em informação pública do Google na data indicada.</p>';
+document.getElementById('app').innerHTML=h;
+document.title='Diagnóstico · '+D.nome;
+</script>
+</body>
+</html>
